@@ -28,7 +28,7 @@
     "@nestjs/platform-fastify": "^11.2.7",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.4",
-    "mongodb": "^6.21.0",
+    "mongodb": "^7.9.0",
     "nestjs-pino": "^4.6.1",
     "node-dependency-injection": "^3.8.0",
     "pino": "^9.14.0",
